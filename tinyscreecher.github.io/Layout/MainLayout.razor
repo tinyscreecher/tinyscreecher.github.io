@@ -1,0 +1,18 @@
+﻿@inherits LayoutComponentBase
+@using Microsoft.Extensions.Options
+@using tinyscreecher.github.io.Configuration
+@inject IOptions<ApplicationOptions> ApplicationOptions
+@inject IOptions<UrlOptions> UrlOptions
+
+<PageTitle>@ApplicationOptions.Value.Title</PageTitle>
+<main class="content">
+    @Body
+</main>
+<a class="github-link"
+   href="@UrlOptions.Value.GitHub"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="GitHub (opens in a new tab)">
+    <img src="images/github.svg" alt="" />
+</a>
+<small class="copyright">© 2026 tinyscreecher</small>

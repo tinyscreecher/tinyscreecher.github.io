@@ -1,0 +1,129 @@
+html, body {
+    font-family: 'Nunito', sans-serif;
+}
+
+h1:focus {
+    outline: none;
+}
+
+.content {
+    padding: 1.1rem;
+}
+
+.home-page {
+    position: fixed;
+    inset: 0;
+    display: grid;
+    place-items: center;
+}
+
+.home-page img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.not-found {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.github-link {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 1;
+    display: grid;
+    width: 2.75rem;
+    height: 2.75rem;
+    place-items: center;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.9);
+    color: #1a1a1a;
+}
+
+.github-link img {
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+.github-link:focus-visible {
+    outline: 3px solid #1a1a1a;
+    outline-offset: 3px;
+}
+
+.copyright {
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    z-index: 1;
+    color: #1a1a1a;
+    font-size: 0.7rem;
+}
+
+#blazor-error-ui {
+    background: lightyellow;
+    bottom: 0;
+    box-shadow: 0 -1px 2px rgba(0, 0, 0, 0.2);
+    display: none;
+    left: 0;
+    padding: 0.6rem 1.25rem 0.7rem 1.25rem;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+    #blazor-error-ui .dismiss {
+        cursor: pointer;
+        position: absolute;
+        right: 0.75rem;
+        top: 0.5rem;
+    }
+
+
+.loading-screen {
+    position: fixed;
+    inset: 0;
+    display: grid;
+    place-items: center;
+}
+
+.loading-progress {
+    position: relative;
+    display: block;
+    width: 6.4rem;
+    height: 6.4rem;
+    margin: 0;
+}
+
+    .loading-progress circle {
+        fill: none;
+        stroke: #e9e6e1;
+        stroke-width: 0.5rem;
+        transform-origin: 50% 50%;
+        transform: rotate(-90deg);
+    }
+
+        .loading-progress circle:last-child {
+            stroke: #1a1a1a;
+            stroke-linecap: round;
+            stroke-dasharray: calc(3.141 * var(--blazor-load-percentage, 0%) * 0.8), 500%;
+            transition: stroke-dasharray 0.05s ease-in-out;
+        }
+
+.loading-progress-text {
+    position: absolute;
+    text-align: center;
+    font-weight: 600;
+    inset: 50% 0 auto;
+    transform: translateY(-50%);
+}
+
+    .loading-progress-text:after {
+        content: var(--blazor-load-percentage-text, "Loading");
+    }
